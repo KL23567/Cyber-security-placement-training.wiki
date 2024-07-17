@@ -31,7 +31,7 @@ Perform sniffing attack using wireshark:
 6. you can see the username and password in the captured network packets 
 
 ![Screenshot (680)](https://github.com/user-attachments/assets/069b0cc6-2641-4e0e-9ee9-b01e773ccc1e)
-![Screenshot (681)](https://github.com/user-attachments/assets/e8e55f1d-865f-4b66-b5ac-ec31573c1bc5)
+![Screenshot (681)](https://github.com/user-attachments/assets/6b1b8424-b11c-49b5-9d5c-11948a7f1336)
 ![Wireshark-Filtering-Showing-Clear-Text-of-user-Name-and-Password](https://github.com/user-attachments/assets/4781fd77-e0f1-4efe-8e52-abae803227f1)
 ![screenshot_tutorial_wireshark_oui_console-f_mobile](https://github.com/user-attachments/assets/9d0c9362-660c-4e33-9711-0b3a1539ac4a)
 ![word-image-130507-21](https://github.com/user-attachments/assets/f6887200-e4b8-4539-955f-b0e38957a8e2)
