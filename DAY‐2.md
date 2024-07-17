@@ -1,7 +1,7 @@
 Linux commands:
 
-touch file.txt(To create text file)
-head file.txt (To print first 10 lines in your text file )
+1. touch file.txt(To create text file)
+2. head file.txt (To print first 10 lines in your text file )
 head -20 file.txt(you can give how many lines want to print)
 tail file.txt(to print last 10 lines in your text file)
 nl file.txt (to count the lines in the file)
