@@ -1,0 +1,23 @@
+Perform XSS(cross site scripting)attack using burpsuite:
+
+1. Open any test website for doing XSS attack
+2. Enter the user id and password in the test website
+3. open the burpsuite application and click the interceptor on
+4. then click the login button in the test website
+5. the website request was captured by the burpsuite
+6. then send the website request to the intruder section in the burpsuite app
+7. next click the position section in the app
+8. set payload position in the password sector 
+9. download the XSS payloads in the github and upload it in the app
+10. click on start attack 
+11. the payload will executed automatically and once the payload executed 
+12. you can see the below request result shows true or success response.
+![Screenshot (680)](https://github.com/user-attachments/assets/e54ac217-5be2-4f9d-8097-2ed6f5d337f2)
+![Screenshot (681)](https://github.com/user-attachments/assets/85bb001f-c6cf-4281-8f86-9d7911213fe1)
+![Screenshot (682)](https://github.com/user-attachments/assets/b8560f36-c3a4-4b15-bae8-252cf62daefb)
+![Screenshot (683)](https://github.com/user-attachments/assets/379be3ce-1f85-4eb3-abdd-4355c26f0aab)
+![Screenshot (684)](https://github.com/user-attachments/assets/3d4daa06-96dc-4c70-8d86-79ab13d836be)
+![Screenshot (685)](https://github.com/user-attachments/assets/0c10dfbf-32b6-45c6-a3ea-e6635c9bb3b9)
+![Screenshot (686)](https://github.com/user-attachments/assets/4b2ed1c7-615b-414c-bb69-21a1d85c8309)
+![Screenshot (687)](https://github.com/user-attachments/assets/bf87e31e-6e94-46f4-ac96-5e81281c2e33)
+![Screenshot (688)](https://github.com/user-attachments/assets/411f2405-1ecf-4ae1-8e02-6cc5d4527be0)
