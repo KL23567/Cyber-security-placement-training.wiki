@@ -32,7 +32,7 @@ Perform sniffing attack using wireshark:
 
 ![Screenshot (680)](https://github.com/user-attachments/assets/069b0cc6-2641-4e0e-9ee9-b01e773ccc1e)
 ![Screenshot (681)](https://github.com/user-attachments/assets/e8e55f1d-865f-4b66-b5ac-ec31573c1bc5)
-![ws-main](https://github.com/user-attachments/assets/e62d3b9f-5483-4f3d-ae81-ed88814354d4)
+![Wireshark-Filtering-Showing-Clear-Text-of-user-Name-and-Password](https://github.com/user-attachments/assets/4781fd77-e0f1-4efe-8e52-abae803227f1)
 ![screenshot_tutorial_wireshark_oui_console-f_mobile](https://github.com/user-attachments/assets/9d0c9362-660c-4e33-9711-0b3a1539ac4a)
 ![word-image-130507-21](https://github.com/user-attachments/assets/f6887200-e4b8-4539-955f-b0e38957a8e2)
 
