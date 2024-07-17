@@ -2,18 +2,18 @@ Linux commands:
 
 1. touch file.txt(To create text file)
 2. head file.txt (To print first 10 lines in your text file )
-head -20 file.txt(you can give how many lines want to print)
-tail file.txt(to print last 10 lines in your text file)
-nl file.txt (to count the lines in the file)
-ipconfig
-iwconfig
-&& to run double command.
-Find - The find command started at the top of the filesystem(/), went through ever directory looking for apache2 in the filename, and then listed all instances found
-cmd - find /1 -type f2 -name apache2 3.
-locate
-whereis
-ps
-cat
+3. head -20 file.txt(you can give how many lines want to print)
+4. tail file.txt(to print last 10 lines in your text file)
+5. nl file.txt (to count the lines in the file)
+6. ipconfig
+7. iwconfig
+8. && to run double command.
+9. Find - The find command started at the top of the filesystem(/), went through ever directory looking for apache2 in the filename, and then listed all instances found
+10. cmd - find /1 -type f2 -name apache2 3.
+11. locate
+12. whereis
+13. ps
+14. cat
 
 Demonstrating the tool TBomb:
 
