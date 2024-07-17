@@ -13,7 +13,7 @@ Perform XSS(cross site scripting)attack using burpsuite:
 11. the payload will executed automatically and once the payload executed 
 12. you can see the below request result shows true or success response.
 ![Screenshot (680)](https://github.com/user-attachments/assets/e54ac217-5be2-4f9d-8097-2ed6f5d337f2)
-![Screenshot (681)](https://github.com/user-attachments/assets/85bb001f-c6cf-4281-8f86-9d7911213fe1)
+![Screenshot (681)](https://github.com/user-attachments/assets/0ece4924-17a9-4364-a691-097f0b927d65)
 ![Screenshot (682)](https://github.com/user-attachments/assets/b8560f36-c3a4-4b15-bae8-252cf62daefb)
 ![Screenshot (683)](https://github.com/user-attachments/assets/379be3ce-1f85-4eb3-abdd-4355c26f0aab)
 ![Screenshot (684)](https://github.com/user-attachments/assets/3d4daa06-96dc-4c70-8d86-79ab13d836be)
