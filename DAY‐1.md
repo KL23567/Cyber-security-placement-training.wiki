@@ -21,3 +21,16 @@ Perform XSS(cross site scripting)attack using burpsuite:
 ![Screenshot (686)](https://github.com/user-attachments/assets/4b2ed1c7-615b-414c-bb69-21a1d85c8309)
 ![Screenshot (687)](https://github.com/user-attachments/assets/bf87e31e-6e94-46f4-ac96-5e81281c2e33)
 ![Screenshot (688)](https://github.com/user-attachments/assets/411f2405-1ecf-4ae1-8e02-6cc5d4527be0)
+
+Perform sniffing attack using wireshark:
+1. use the test website for this sniffing attack
+2. we can enter the credentials and click login 
+3. open the wireshark tool and start capturing network packets
+4. in the search field enter http and click enter 
+5. the test website http network packets are captured 
+6. you can see the username and password in the captured network packets 
+
+![Screenshot (680)](https://github.com/user-attachments/assets/069b0cc6-2641-4e0e-9ee9-b01e773ccc1e)
+![Screenshot (681)](https://github.com/user-attachments/assets/e8e55f1d-865f-4b66-b5ac-ec31573c1bc5)
+![ws-main](https://github.com/user-attachments/assets/e62d3b9f-5483-4f3d-ae81-ed88814354d4)
+
