@@ -13,4 +13,27 @@
 ![image](https://github.com/user-attachments/assets/7216b5f6-f375-4743-a413-3aa5546b4665)
 ![image](https://github.com/user-attachments/assets/e3390bf6-3443-4ec9-90d6-26b435a0e179)
 
+**Perform xss attack using burpsuite:**
+1. Open the burpsuite and set up the proxy 
+2. Next step is to go the test website(testfire)
+3. Next you can on the interceptor in the burpsuite
+4. Enter the login credentials in the test website 
+5. Capture the request with the help of burpsuite
+6. Next send the request to the burpsuite intruder option and set payload and attack type
+7. Download the XML payloads from the github and load iit 
+8. Next start attack 
+9. The payload will execute one by one automatically 
+10. Once the correct payload was executed the response will show true or success
+
+![image](https://github.com/user-attachments/assets/9b79ea2b-2c3e-4305-b3f7-9fbc0886ac92)
+![image](https://github.com/user-attachments/assets/459f489b-73b8-4908-8a3b-5ae1e764c4ec)
+![image](https://github.com/user-attachments/assets/8ad42382-dd80-4218-b43f-e95b0c20f140)
+![Screenshot_2024-07-19_09_58_31](https://github.com/user-attachments/assets/299359b9-fcdb-451b-a78d-1291b22bd45e)
+![image](https://github.com/user-attachments/assets/02d3665a-e65a-4b4b-85be-7820d0a314e1)
+![image](https://github.com/user-attachments/assets/2e8411d7-982d-4773-8d78-2ae1c7dbc26d)
+![image](https://github.com/user-attachments/assets/dc194a5f-a2cc-419d-8ad0-15aa457a031c)
+
+
+
+
 
