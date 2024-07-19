@@ -55,7 +55,7 @@
 ![Screenshot (709)](https://github.com/user-attachments/assets/d6b1be08-fe82-40d9-a970-31d93b56f71f)
 ![Screenshot (710)](https://github.com/user-attachments/assets/2c82f647-c11d-4e2c-89c4-027c79269b20)
 
-**Nmap scanning**
+**Nmap scanning:**
 1. First open network mapping tool called nmap 
 2. Next you can give the basic command and scan it using ip address 
 3. The first command is to scan is nmap -0 ip address (this command is used to scan the operating system of the particular ip address)
