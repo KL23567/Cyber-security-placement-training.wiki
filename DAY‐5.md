@@ -6,7 +6,7 @@
 5. set the IP of server 10.10.10.0
 6. set the IP'S of PC1-10.10.10.1, PC2-10.10.10.2, PC3-10.10.10.3
 7. go to the server services tab and edit the html page 
-8. open any PC and go to the web browser and enter server IP of 10.10.10.0 yo can see the before you can edited html page.
+8. open any PC and go to the web browser and enter server IP of 10.10.10.0 now you can see the html page.
 
 ![Screenshot (151)](https://github.com/user-attachments/assets/1d555e97-ca61-4747-8465-10fd9f643514)
 ![Screenshot (214)](https://github.com/user-attachments/assets/f04ad1c7-3be4-4dea-96af-58156e9271e5)
