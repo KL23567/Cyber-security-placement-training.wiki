@@ -3,7 +3,7 @@
 2. set up three virtual computers 
 3. set up one switch and server 
 4. connect the server to switch and connect the three PC to the switch
-5. set the Ip of server 10.10.10.0
+5. set the IP of server 10.10.10.0
 6. set the IP'S of PC1-10.10.10.1, PC2-10.10.10.2, PC3-10.10.10.3
 7. go to the server services tab and edit the html page 
 8. open any PC and go to the web browser and enter server IP of 10.10.10.0 yo can see the before you can edited html page.
