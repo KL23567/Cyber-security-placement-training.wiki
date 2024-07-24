@@ -33,7 +33,7 @@
 ![image](https://github.com/user-attachments/assets/2e8411d7-982d-4773-8d78-2ae1c7dbc26d)
 ![image](https://github.com/user-attachments/assets/dc194a5f-a2cc-419d-8ad0-15aa457a031c)
 
-**Steganography:**
+**STEGANOGRAPHY:**
 1. First you can need one txt file and image file to perform this stegnography 
 2. Next you can open the windows cmd as administrator to get the admin privileges
 3. Type the command mentioned below 
