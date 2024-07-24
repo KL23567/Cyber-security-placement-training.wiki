@@ -1,4 +1,4 @@
-**Sniffing attack using wireshark:**
+**SNIFFING ATTACK USING WIRESHARK:**
 1. Open any test website for sniffing attack 
 2. Login in the test website (testfire)
 3. Use wireshark tool for capturing the network packets 
