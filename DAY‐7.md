@@ -13,3 +13,6 @@
 ![Screenshot (262)](https
 ![Screenshot (270)](https://github.com/user-attachments/assets/eaeafa5b-abd9-45c8-b7a5-98601a0e2778)
 
+**SIMULATING DNS USING CISCO PACKET TRACER:**
+1. set up one pc 
+
