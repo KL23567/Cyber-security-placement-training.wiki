@@ -1,4 +1,4 @@
-PERFORM XSS(CROSS SITE SCRIPTING)ATTACK USING BURPSUITE :
+**PERFORM XSS(CROSS SITE SCRIPTING)ATTACK USING BURPSUITE** :
 
 1. Open any test website for doing XSS attack
 2. Enter the user id and password in the test website
@@ -22,7 +22,7 @@ PERFORM XSS(CROSS SITE SCRIPTING)ATTACK USING BURPSUITE :
 ![Screenshot (687)](https://github.com/user-attachments/assets/bf87e31e-6e94-46f4-ac96-5e81281c2e33)
 ![Screenshot (688)](https://github.com/user-attachments/assets/411f2405-1ecf-4ae1-8e02-6cc5d4527be0)
 
-PERFORM SNIFFING ATTACK USING WIRESHARK :
+**PERFORM SNIFFING ATTACK USING WIRESHARK** :
 1. use the test website for this sniffing attack
 2. we can enter the credentials and click login 
 3. open the wireshark tool and start capturing network packets
