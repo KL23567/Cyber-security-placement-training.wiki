@@ -1,4 +1,4 @@
-Linux commands:
+LINUX COMMANDS:
 
 1. touch file.txt(To create text file)
 2. head file.txt (To print first 10 lines in your text file )
