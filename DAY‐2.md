@@ -15,7 +15,7 @@
 13. ps
 14. cat
 
-Demonstrating the tool TBomb:
+**DEMONSTRATING THE TOOL TBOMB**:
 
 Install the TBomb tool using the command mentioned below:
 1. python --version
