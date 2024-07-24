@@ -1,4 +1,4 @@
-**LINUX COMMANDS**:
+**LINUX COMMANDS** :
 
 1. touch file.txt(To create text file)
 2. head file.txt (To print first 10 lines in your text file )
@@ -15,7 +15,7 @@
 13. ps
 14. cat
 
-**DEMONSTRATING THE TOOL TBOMB**:
+**DEMONSTRATING THE TOOL TBOMB** :
 
 Install the TBomb tool using the command mentioned below:
 1. python --version
