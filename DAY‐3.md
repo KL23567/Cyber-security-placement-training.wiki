@@ -13,7 +13,7 @@
 ![image](https://github.com/user-attachments/assets/7216b5f6-f375-4743-a413-3aa5546b4665)
 ![image](https://github.com/user-attachments/assets/e3390bf6-3443-4ec9-90d6-26b435a0e179)
 
-**Perform xss attack using burpsuite:**
+**PERFORM XSS ATTACK USING BURPSUITE:**
 1. Open the burpsuite and set up the proxy 
 2. Next step is to go the test website(testfire)
 3. Next you can on the interceptor in the burpsuite
