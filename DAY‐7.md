@@ -13,4 +13,5 @@
 ![Screenshot (282)](https://github.com/user-attachments/assets/3873b754-5ac9-4333-85ad-00c89deff8c5)
 ![Screenshot (283)](https://github.com/user-attachments/assets/6affa266-44fc-4e91-bb3b-758ae2cebed1)
 ![Screenshot (285)](https://github.com/user-attachments/assets/9af09632-4762-471d-87ad-789be5429117)
-![Screenshot (272)](https://github.com/user-attachments/assets/51435320-77cd-44e4-98a2-5199b2e0ce9e)
+![Screenshot (286)](https://github.com/user-attachments/assets/34885976-d8d5-4a59-95c3-60371bd7e3fe)
+
