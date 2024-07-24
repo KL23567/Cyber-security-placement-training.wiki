@@ -1,4 +1,4 @@
-**SNIFFING ATTACK USING WIRESHARK:**
+**SNIFFING ATTACK USING WIRESHARK :**
 1. Open any test website for sniffing attack 
 2. Login in the test website (testfire)
 3. Use wireshark tool for capturing the network packets 
@@ -13,7 +13,7 @@
 ![image](https://github.com/user-attachments/assets/7216b5f6-f375-4743-a413-3aa5546b4665)
 ![image](https://github.com/user-attachments/assets/e3390bf6-3443-4ec9-90d6-26b435a0e179)
 
-**PERFORM XSS ATTACK USING BURPSUITE:**
+**PERFORM XSS ATTACK USING BURPSUITE :**
 1. Open the burpsuite and set up the proxy 
 2. Next step is to go the test website(testfire)
 3. Next you can on the interceptor in the burpsuite
@@ -33,7 +33,7 @@
 ![image](https://github.com/user-attachments/assets/2e8411d7-982d-4773-8d78-2ae1c7dbc26d)
 ![image](https://github.com/user-attachments/assets/dc194a5f-a2cc-419d-8ad0-15aa457a031c)
 
-**STEGANOGRAPHY:**
+**STEGANOGRAPHY :**
 1. First you can need one txt file and image file to perform this stegnography 
 2. Next you can open the windows cmd as administrator to get the admin privileges
 3. Type the command mentioned below 
@@ -55,7 +55,7 @@
 ![Screenshot (709)](https://github.com/user-attachments/assets/d6b1be08-fe82-40d9-a970-31d93b56f71f)
 ![Screenshot (710)](https://github.com/user-attachments/assets/2c82f647-c11d-4e2c-89c4-027c79269b20)
 
-**NMAP SCANNING:**
+**NMAP SCANNING :**
 1. First open network mapping tool called nmap 
 2. Next you can give the basic command and scan it using ip address 
 3. The first command is to scan is nmap -0 ip address (this command is used to scan the operating system of the particular ip address)
