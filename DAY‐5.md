@@ -4,7 +4,7 @@
 3. next enter the secret key as 16 digit 
 4. now you can get the encrypted output
 5. next go to the decryption and enter the encrypted output
-6. enter the before you given secret key and click on decrypt 
+6. after enter the before you given secret key and click on decrypt 
 7. now you can see the word before you can enter.
 
 ![Screenshot (34)](https://github.com/user-attachments/assets/5305c673-20ef-46ff-b596-862a19a7e4b4)
