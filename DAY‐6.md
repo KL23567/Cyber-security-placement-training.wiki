@@ -1,4 +1,4 @@
-**Simulating http protocol using cisco packet tracer:**
+**SIMULATING HTTP PROTOCOL USING CISCO PACKET TRACER:**
 1. Download and install the cisco packet tracer 
 2. set up three virtual computers 
 3. set up one switch and server 
