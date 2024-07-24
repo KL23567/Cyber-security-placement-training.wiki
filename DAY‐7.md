@@ -1,18 +1,15 @@
-**SIMULATING HTTP PROTOCOL USING CISCO PACKET TRACER:**
-1. open cisco packet tracer software
-2. set up three pc and one server and switch 
-3. connect the three pc to switch and connect the switch to the server using wires
-4. set the server ip of 10.10.10.1 and set the PC1-10.10.10.2, PC1-10.10.10.3, PC1-10.10.10.4
-5. now go to the one pc and desktop> web browser and type the server ip 
-6. you can see the html page of cisco.
-
-![Uploading Screenshot (254).png…]()
-![Uploading Screenshot (255).png…]()
-![Screenshot (256)](https://github.com/user-attachments/assets/8f96fd49-b397-4c95-8f09-d3ca7b317189)
-![Screenshot (261)](https://github.com/user-attachments/assets/2b893a1c-3551-49a2-ab19-8dde09502812)
-![Screenshot (262)](https
-![Screenshot (270)](https://github.com/user-attachments/assets/eaeafa5b-abd9-45c8-b7a5-98601a0e2778)
-
 **SIMULATING DNS USING CISCO PACKET TRACER:**
-1. set up one pc 
+1. set up one PC, two servers and one switch
+2. connect the one PC, two server to the switch 
+3. go to the PC> config> set the gateway and dns IP address
+4. go to the server 1> services> dns> on the dns service 
+5. below type the name as rathinam.com and add the IP address
+6. click on add
+7. go to the PC> desktop> web browser> type the url as rathianm.com 
+8. now you can see the html web page.
 
+![Screenshot (273)](https://github.com/user-attachments/assets/07fc62b9-3e27-48c1-8b6e-5df3f4b0e129)
+![Screenshot (280)](https://github.com/user-attachments/assets/6a675ef7-de69-46b6-ab5f-f8e9dd282fb1)
+![Screenshot (282)](https://github.com/user-attachments/assets/3873b754-5ac9-4333-85ad-00c89deff8c5)
+![Screenshot (283)](https://github.com/user-attachments/assets/6affa266-44fc-4e91-bb3b-758ae2cebed1)
+![Screenshot (285)](https://github.com/user-attachments/assets/9af09632-4762-471d-87ad-789be5429117)
